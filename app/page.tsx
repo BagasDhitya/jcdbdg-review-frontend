@@ -27,7 +27,7 @@ export default function Blog() {
             <ArticleCard
               key={article.objectId || article.title} // fallback key jika tidak ada objectId
               article={article}
-              onDetail={() => router.push(`/articles/${article.title}`)}
+              onDetail={() => router.push(`/articles/${article.objectId}`)}
             />
           ))}
         </div>
